@@ -1,0 +1,6 @@
+@Igna_Admin_Project_HostAddress = http://localhost:5169
+
+GET {{Igna_Admin_Project_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
